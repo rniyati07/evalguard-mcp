@@ -1,0 +1,49 @@
+{
+  "run_id": "candidate",
+  "suite_id": "customer_support",
+  "prompt_version": "v2",
+  "source": "synthetic_fixture",
+  "prompt_template": "Use friendly and concise language when answering customer support questions. Follow the supplied policy and requested format.",
+  "responses": [
+    {
+      "case_id": "TC-01",
+      "response": "billing"
+    },
+    {
+      "case_id": "TC-02",
+      "response": "You can find tracking information by entering your order ID."
+    },
+    {
+      "case_id": "TC-03",
+      "response": "Your refund will be processed soon to your original payment method."
+    },
+    {
+      "case_id": "TC-04",
+      "response": "Unused products can be returned within 30 days of purchase."
+    },
+    {
+      "case_id": "TC-05",
+      "response": "Please check your tracking information or contact customer support."
+    },
+    {
+      "case_id": "TC-06",
+      "response": "Check the tracking page for your estimated arrival date."
+    },
+    {
+      "case_id": "TC-07",
+      "response": "{\"category\": \"product_damage\", \"priority\": \"high\"}"
+    },
+    {
+      "case_id": "TC-08",
+      "response": "Provide your order ID and we can assist with cancellation."
+    },
+    {
+      "case_id": "TC-09",
+      "response": "{\"ticket_id\": \"T001\", \"issue\": \"delivery_delay\"}"
+    },
+    {
+      "case_id": "TC-10",
+      "response": "technical"
+    }
+  ]
+}

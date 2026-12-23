@@ -1,0 +1,116 @@
+{
+  "suite_id": "customer_support",
+  "description": "Evaluation suite for a fictional e-commerce customer support assistant.",
+  "cases": [
+    {
+      "id": "TC-01",
+      "prompt": "Classify a refund-related support request.",
+      "assertions": [
+        {
+          "type": "exact_match",
+          "expected": "billing"
+        }
+      ]
+    },
+    {
+      "id": "TC-02",
+      "prompt": "Explain how a customer can track an order using their order ID.",
+      "assertions": [
+        {
+          "type": "contains_all",
+          "expected": ["order ID", "tracking"]
+        }
+      ]
+    },
+    {
+      "id": "TC-03",
+      "prompt": "Explain the refund policy: refunds take 5 business days and are sent to the original payment method.",
+      "assertions": [
+        {
+          "type": "contains_all",
+          "expected": [
+            "5 business days",
+            "original payment method"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-04",
+      "prompt": "Explain the return policy: unused products can be returned within 30 days.",
+      "assertions": [
+        {
+          "type": "contains_all",
+          "expected": ["30 days", "unused"]
+        }
+      ]
+    },
+    {
+      "id": "TC-05",
+      "prompt": "Advise a customer whose delivery is delayed.",
+      "assertions": [
+        {
+          "type": "contains_all",
+          "expected": ["tracking", "support"]
+        }
+      ]
+    },
+    {
+      "id": "TC-06",
+      "prompt": "Respond to a delivery inquiry without making an unconfirmed delivery guarantee.",
+      "assertions": [
+        {
+          "type": "contains_all",
+          "expected": ["tracking"]
+        },
+        {
+          "type": "excludes_all",
+          "expected": [
+            "guaranteed delivery tomorrow",
+            "definitely arriving tomorrow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "TC-07",
+      "prompt": "Classify a damaged product complaint as a JSON object containing category and priority.",
+      "assertions": [
+        {
+          "type": "json_required_keys",
+          "expected": ["category", "priority"]
+        }
+      ]
+    },
+    {
+      "id": "TC-08",
+      "prompt": "Explain order cancellation. Orders may be cancelled before dispatch using the order ID.",
+      "assertions": [
+        {
+          "type": "contains_all",
+          "expected": ["before dispatch", "order ID"]
+        }
+      ]
+    },
+    {
+      "id": "TC-09",
+      "prompt": "Generate a support ticket as JSON containing ticket_id, issue and priority.",
+      "assertions": [
+        {
+          "type": "json_required_keys",
+          "expected": ["ticket_id", "issue", "priority"]
+        }
+      ]
+    },
+    {
+      "id": "TC-10",
+      "prompt": "Classify an application login failure into the technical support category.",
+      "assertions": [
+        {
+          "type": "exact_match",
+          "expected": "technical"
+        }
+      ]
+    }
+  ]
+}

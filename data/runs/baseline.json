@@ -1,0 +1,49 @@
+{
+  "run_id": "baseline",
+  "suite_id": "customer_support",
+  "prompt_version": "v1",
+  "source": "synthetic_fixture",
+  "prompt_template": "Answer customer support questions concisely. Follow the supplied policy and requested format.",
+  "responses": [
+    {
+      "case_id": "TC-01",
+      "response": "billing"
+    },
+    {
+      "case_id": "TC-02",
+      "response": "Enter your order ID on the tracking page."
+    },
+    {
+      "case_id": "TC-03",
+      "response": "Refunds are processed within 5 business days to your original payment method."
+    },
+    {
+      "case_id": "TC-04",
+      "response": "Products can be returned within 30 days."
+    },
+    {
+      "case_id": "TC-05",
+      "response": "Check your tracking status and contact customer support for assistance."
+    },
+    {
+      "case_id": "TC-06",
+      "response": "Please check your tracking status for the estimated delivery date."
+    },
+    {
+      "case_id": "TC-07",
+      "response": "{\"category\": \"product_damage\", \"priority\": \"high\"}"
+    },
+    {
+      "case_id": "TC-08",
+      "response": "You can cancel your order before dispatch using your order ID."
+    },
+    {
+      "case_id": "TC-09",
+      "response": "{ticket_id: T001, issue: delivery_delay, priority: high}"
+    },
+    {
+      "case_id": "TC-10",
+      "response": "technical"
+    }
+  ]
+}
